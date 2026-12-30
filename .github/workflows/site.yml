@@ -36,6 +36,15 @@ jobs:
           path: site
       - id: publication
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # GitHub échoue parfois quelques secondes : on réessaie une fois.
+      - name: Attendre avant de réessayer
+        if: steps.publication.outcome == 'failure'
+        run: sleep 45
+      - name: Deuxième tentative
+        if: steps.publication.outcome == 'failure'
+        uses: actions/deploy-pages@v5
 
       # GitHub coupe les tâches planifiées après 60 jours sans changement dans le dépôt.
       - name: Garder la tâche active

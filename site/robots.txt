@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peisey1650.com/sitemap.xml

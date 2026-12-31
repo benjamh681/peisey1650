@@ -20,3 +20,7 @@ Tout changement enregistré sur la branche `main` est en ligne en une à deux mi
 Onglet *Actions*, « Mettre le site à jour », puis *Run workflow*.
 
 Photos et textes : tous droits réservés.
+
+## Statistiques de visite
+
+Les visites et les clics vers Airbnb sont comptés par GoatCounter : https://peisey1650.goatcounter.com (accès privé, même connexion que l'autre site du compte). Pour ne pas compter ses propres visites, ouvrir une fois https://peisey1650.com/#toggle-goatcounter sur chaque appareil.
